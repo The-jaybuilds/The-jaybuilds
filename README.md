@@ -17,7 +17,7 @@
 </p>
 
 
-# Hi, I'm [Your Name]
+# Hi, I'm Jay B. Lohar
 
 Python Developer | Machine Learning & Data Analytics
 
