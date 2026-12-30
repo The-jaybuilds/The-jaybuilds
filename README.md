@@ -17,7 +17,29 @@
 </p>
 
 
+# Hi, I'm [Your Name]
 
+Python Developer | Machine Learning & Data Analytics
+
+## What I Do
+- Data Analysis
+- Predictive Machine Learning
+- Python Automation
+- ML Model Development
+- Streamlit Applications
+
+## Technologies
+Python | Pandas | NumPy
+Scikit-learn | XGBoost
+Matplotlib | Seaborn | Streamlit
+
+## Projects
+- Customer Churn Prediction
+- Sales Prediction
+
+## Contact
+LinkedIn: [https://www.linkedin.com/in/jai-lohar-572610309/]
+Email: [jay.lohar.dev@gmail.com]
 <!--
 **The-jaybuilds/The-jaybuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
